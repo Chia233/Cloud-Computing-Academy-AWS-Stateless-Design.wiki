@@ -10,7 +10,7 @@ Below are the project requirements:
 - If multiple Students submit the same document to the server, a SMS and email notification is sent to the server Admin
 
 
-## Brief
+## Stack Brief
 
 Since this is a AWS services demo, most of the front end is served by minimal functional design with only a PHP web server used for user authentication.
 
@@ -30,15 +30,19 @@ You'll also need to generate a public-private key that you can generate from you
 
 Modifications to the code are required to run the project for authentication purposes. Below are the things that you'll need to modify:
 
-Lambda function.py
+### Lambda function.py
 
 S3 bucket name and public-private key.
 
-doLogin.php
+![](https://i.imgur.com/MTKOpW1.png)
+
+### doLogin.php
 
 PHP connection via mysqli to a SQL database. A user table will also need to be generated with both username and password.
 
-upload.php
+![](https://i.imgur.com/Q0zJEOl.png)
+
+### upload.php
 
 ![](https://i.imgur.com/zjr0YAm.png)
 # Design
