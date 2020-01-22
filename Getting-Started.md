@@ -58,13 +58,21 @@ An event listener attached to the S3 bucket listening to the PUT SQL command now
 
 ![](https://i.imgur.com/yTlaS8o.png)
 
-In this instance, i am running a python script trigger. Via boto3/noSQL/dynamoDB, a query is made to the RDS database to check if the ETag/md5 of the object matches any particular string in the database. If there is, the duplicate flag will be set to true and returns the result. If there isn't, the query returns false.
+In this instance, i am running a python script trigger. Via boto3/noSQL/dynamoDB, a query is made to the RDS database to check if the ETag/md5 of the object matches any particular string in the database. If there is, the duplicate flag will be set to true and returns the result. If there isn't, duplicate flag and query returns false and moves the file to another S3 bucket.
 
 ![](https://i.imgur.com/zJG8BFy.png)
 
 ![](https://i.imgur.com/zuBn12X.png)
 
+If there is a duplicate, an SNS notification sent via email and SMS to the appropriate subscribers (the server Admin, in this case)
 
+![](https://i.imgur.com/QxhoFXo.png)
+
+![](https://i.imgur.com/r3dPWfd.png)
+
+# Known Bugs
+
+A Duplicate object notification might sometimes trigger multiple times on a single file
 
 
 
