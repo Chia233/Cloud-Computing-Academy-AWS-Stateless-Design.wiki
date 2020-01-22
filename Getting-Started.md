@@ -17,10 +17,10 @@ Since this is a AWS services demo, most of the front end is served by minimal fu
 Web stack: HTML/JS/PHP
 
 AWS Services used:
--Lambda
--SNS/Push Notifications
--S3/Glacier
--RDS
+*-Lambda
+*-SNS/Push Notifications
+*-S3/Glacier
+*-RDS
 
 # Getting Started
 
@@ -44,6 +44,8 @@ PHP connection via mysqli to a SQL database. A user table will also need to be g
 
 ### upload.php
 
+S3 bucket name and public-private key.
+
 ![](https://i.imgur.com/zjr0YAm.png)
 
 # Design
@@ -52,13 +54,15 @@ PHP connection via mysqli to a SQL database. A user table will also need to be g
 
 The design of the project is fairly simple. After authentication, students can navigate to upload.php to upload their desired files. The files will then be uploaded into the desired S3 bucket. 
 
+Simple backup and security has also been implemented in the form of IAM access and glacier policies Together with AWS CloudFormation in the event that forklifting is required.
+
 ![](https://i.imgur.com/yqTXa1W.png)
 
 An event listener attached to the S3 bucket listening to the PUT SQL command now triggers the Lambda function to run.
 
 ![](https://i.imgur.com/yTlaS8o.png)
 
-In this instance, i am running a python script trigger. Via boto3/noSQL/dynamoDB, a query is made to the RDS database to check if the ETag/md5 of the object matches any particular string in the database. If there is, the duplicate flag will be set to true and returns the result. If there isn't, duplicate flag and query returns false and moves the file to another S3 bucket.
+In this instance, I am running a python script trigger. Via boto3/noSQL/dynamoDB, a query is made to the RDS database to check if the ETag/md5 of the object matches any particular string in the database. If there is, the duplicate flag will be set to true and returns the result. If there isn't, duplicate flag and query returns false and moves the file to another S3 bucket.
 
 ![](https://i.imgur.com/zJG8BFy.png)
 
