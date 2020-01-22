@@ -32,7 +32,7 @@ Modifications to the code are required to run the project for authentication pur
 
 ### Lambda function.py
 
-S3 bucket name and public-private key.
+S3 bucket name and public-private key. DynamoDB table name.
 
 ![](https://i.imgur.com/MTKOpW1.png)
 
