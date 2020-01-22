@@ -40,6 +40,6 @@ PHP connection via mysqli to a SQL database. A user table will also need to be g
 
 upload.php
 
-![](https://imgur.com/zjr0YAm)
+![](https://i.imgur.com/zjr0YAm.png)
 # Design
 
