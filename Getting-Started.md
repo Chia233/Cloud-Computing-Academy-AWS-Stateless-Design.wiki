@@ -17,10 +17,10 @@ Since this is a AWS services demo, most of the front end is served by minimal fu
 Web stack: HTML/JS/PHP
 
 AWS Services used:
-*-Lambda
-*-SNS/Push Notifications
-*-S3/Glacier
-*-RDS
+- Lambda
+- SNS/Push Notifications
+- S3/Glacier
+- RDS
 
 # Getting Started
 
