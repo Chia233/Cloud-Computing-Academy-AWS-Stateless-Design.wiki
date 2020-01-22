@@ -2,12 +2,12 @@
 
 This is a practice project in implementing various AWS services to achieve a mostly-stateless design with a basic PHP web server returning the results of authentication requests. 
 
-The prose describes a company called "Cloud Computing Academy" that requires a notification system built on AWS that can be used to detect duplicate submissions of a student's work that will be uploaded into a cloud server.
+The prose describes a company called "Cloud Computing Academy" that requires a notification system built on AWS that can be used to detect duplicate submissions of a student's work that would be uploaded into the server.
 
 Below are the project requirements:
 - Students need to be able to login to the site via authentication
 - Students can then upload their submitted work into a cloud server
-- If multiple Students submit the same document to the server, a SMS and email notification is sent to the server Admin
+- If Students submit the same document to the server, a SMS and email notification is sent to the server Admin
 
 
 ## Stack Brief
